@@ -1,0 +1,78 @@
+{
+  "url": "https://pareto-plus.ai/clients/vscode/v1/chat/completions",
+  "prompt": "1부터 5000까지 숫자를 한 줄에 하나씩, 다른 말 없이 써줘.",
+  "results": [
+    {
+      "requested_max_tokens": 1000,
+      "requested_model": "auto",
+      "started_at": "2026-12-14T16:15:51",
+      "http_status": 200,
+      "response_model": "openai/gpt-6-luna",
+      "finish_reason": "length",
+      "prompt_tokens": 27,
+      "completion_tokens": 1000,
+      "ttft_s": 4.064,
+      "total_s": 7.128,
+      "tokens_per_s": 326.4,
+      "output_chars": 1331,
+      "x_headers": {
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "DENY",
+        "X-Powered-By": "Express",
+        "X-Request-Id": "req_2c0aaea10e0324d9d1df",
+        "X-Router-Mode": "auto",
+        "X-Router-Model": "openai/gpt-6-luna",
+        "X-Router-Profile": "general"
+      },
+      "error": null
+    },
+    {
+      "requested_max_tokens": 2500,
+      "requested_model": "auto",
+      "started_at": "2026-12-14T16:15:58",
+      "http_status": 200,
+      "response_model": "openai/gpt-6-luna",
+      "finish_reason": "length",
+      "prompt_tokens": 27,
+      "completion_tokens": 2500,
+      "ttft_s": 3.162,
+      "total_s": 12.1,
+      "tokens_per_s": 279.7,
+      "output_chars": 4167,
+      "x_headers": {
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "DENY",
+        "X-Powered-By": "Express",
+        "X-Request-Id": "req_94a023ea2d1444135bd8",
+        "X-Router-Mode": "auto",
+        "X-Router-Model": "openai/gpt-6-luna",
+        "X-Router-Profile": "general"
+      },
+      "error": null
+    },
+    {
+      "requested_max_tokens": 8000,
+      "requested_model": "auto",
+      "started_at": "2026-12-14T16:16:10",
+      "http_status": 200,
+      "response_model": "openai/gpt-6-luna",
+      "finish_reason": "length",
+      "prompt_tokens": 27,
+      "completion_tokens": 8000,
+      "ttft_s": 4.631,
+      "total_s": 36.032,
+      "tokens_per_s": 254.8,
+      "output_chars": 12952,
+      "x_headers": {
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "DENY",
+        "X-Powered-By": "Express",
+        "X-Request-Id": "req_d0ad5c66a6455d281970",
+        "X-Router-Mode": "auto",
+        "X-Router-Model": "openai/gpt-6-luna",
+        "X-Router-Profile": "general"
+      },
+      "error": null
+    }
+  ]
+}
