@@ -1,0 +1,30 @@
+{
+  "url": "https://pareto-plus.ai/clients/vscode/v1/chat/completions",
+  "prompt": "1부터 5000까지 숫자를 한 줄에 하나씩, 다른 말 없이 써줘.",
+  "results": [
+    {
+      "requested_max_tokens": null,
+      "requested_model": "auto",
+      "started_at": "2026-12-15T13:06:52",
+      "http_status": 200,
+      "response_model": "openai/gpt-6-luna",
+      "finish_reason": "stop",
+      "prompt_tokens": 27,
+      "completion_tokens": 14297,
+      "ttft_s": 2.534,
+      "total_s": 65.364,
+      "tokens_per_s": 227.6,
+      "output_chars": 23892,
+      "x_headers": {
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "DENY",
+        "X-Powered-By": "Express",
+        "X-Request-Id": "req_abb828e98941821bd484",
+        "X-Router-Mode": "auto",
+        "X-Router-Model": "openai/gpt-6-luna",
+        "X-Router-Profile": "general"
+      },
+      "error": null
+    }
+  ]
+}

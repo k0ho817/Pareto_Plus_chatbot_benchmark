@@ -1,0 +1,30 @@
+{
+  "url": "https://pareto-plus.ai/clients/vscode/v1/chat/completions",
+  "prompt": "1부터 5000까지 숫자를 한 줄에 하나씩, 다른 말 없이 써줘.",
+  "results": [
+    {
+      "requested_max_tokens": 16000,
+      "requested_model": "anthropic/claude-haiku-5-5",
+      "started_at": "2026-12-15T13:11:00",
+      "http_status": 200,
+      "response_model": "anthropic/claude-haiku-5-5",
+      "finish_reason": "stop",
+      "prompt_tokens": 46,
+      "completion_tokens": 14165,
+      "ttft_s": 1.795,
+      "total_s": 39.377,
+      "tokens_per_s": 376.9,
+      "output_chars": 23892,
+      "x_headers": {
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "DENY",
+        "X-Powered-By": "Express",
+        "X-Request-Id": "req_54efd726958b03b930d8",
+        "X-Router-Mode": "model_specified",
+        "X-Router-Model": "anthropic/claude-haiku-5-5",
+        "X-Router-Profile": "general"
+      },
+      "error": null
+    }
+  ]
+}
