@@ -1,0 +1,2903 @@
+{
+  "meta": {
+    "url": "https://pareto-plus.ai/clients/vscode/v1/chat/completions",
+    "models": [
+      "auto"
+    ],
+    "cases": [
+      "max_tokens",
+      "max_completion_tokens",
+      "nonstream_basic",
+      "stream_basic",
+      "tool_nonstream",
+      "tool_stream",
+      "tool_roundtrip",
+      "parallel_tools",
+      "tool_choice_forced",
+      "tool_choice_none",
+      "tool_no_properties",
+      "json_mode",
+      "stop_sequence",
+      "developer_role",
+      "vision"
+    ],
+    "repetitions": 5,
+    "run_started": "2026-12-15T13:47:54",
+    "run_finished": "2026-12-15T13:49:11"
+  },
+  "results": [
+    {
+      "case": "max_tokens",
+      "model": "auto",
+      "rep": 1,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "completion_tokens=30",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_5826734e038708af5084",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "length",
+        "usage": {
+          "prompt_tokens": 26,
+          "completion_tokens": 30,
+          "total_tokens": 56
+        },
+        "content": "1\n2\n",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.0,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "max_completion_tokens",
+      "model": "auto",
+      "rep": 1,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "completion_tokens=30",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_70f930be571e9d87f130",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "length",
+        "usage": {
+          "prompt_tokens": 26,
+          "completion_tokens": 30,
+          "total_tokens": 56
+        },
+        "content": "1\n2",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.02,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "nonstream_basic",
+      "model": "auto",
+      "rep": 1,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_14d2315563d8939e31e3",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 13,
+          "completion_tokens": 29,
+          "total_tokens": 42
+        },
+        "content": "OK",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.78,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "stream_basic",
+      "model": "auto",
+      "rep": 1,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_03efd59379384957386f",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 13,
+          "completion_tokens": 24,
+          "total_tokens": 37
+        },
+        "content": "OK",
+        "tool_calls": [],
+        "chunks": 3,
+        "saw_done": true,
+        "bad_lines": 0,
+        "total_s": 0.53,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_nonstream",
+      "model": "auto",
+      "rep": 1,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_5c71136040ef76a4f7fd",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "tool_calls",
+        "usage": {
+          "prompt_tokens": 62,
+          "completion_tokens": 18,
+          "total_tokens": 80
+        },
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_63fe818c1b1b4ca39341ac1be52459d0",
+            "name": "get_weather",
+            "arguments": "{\"city\":\"서울\"}"
+          }
+        ],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 2.71,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_stream",
+      "model": "auto",
+      "rep": 1,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_9593161c8b8665e4bf87",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "tool_calls",
+        "usage": {
+          "prompt_tokens": 62,
+          "completion_tokens": 18,
+          "total_tokens": 80
+        },
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_eff02c69c13749cf9715e596f811eddf",
+            "name": "get_weather",
+            "arguments": "{\"city\":\"서울\"}"
+          }
+        ],
+        "chunks": 8,
+        "saw_done": true,
+        "bad_lines": 0,
+        "total_s": 0.65,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_roundtrip",
+      "model": "auto",
+      "rep": 1,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_2b919e415c5c86f1636b",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 106,
+          "completion_tokens": 19,
+          "total_tokens": 125
+        },
+        "content": "서울은 현재 맑고 기온은 3°C예요.",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.03,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "parallel_tools",
+      "model": "auto",
+      "rep": 1,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "2개 호출",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_67c2ecdeca9603f34990",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "tool_calls",
+        "usage": {
+          "prompt_tokens": 70,
+          "completion_tokens": 49,
+          "total_tokens": 119
+        },
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_382ed55913f54dbaafbaa136bc036c2a",
+            "name": "get_weather",
+            "arguments": "{\"city\": \"서울\"}"
+          },
+          {
+            "id": "call_26e3a086d6bf43d588d8d560137477c8",
+            "name": "get_weather",
+            "arguments": "{\"city\": \"부산\"}"
+          }
+        ],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.02,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_choice_forced",
+      "model": "auto",
+      "rep": 1,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "강제 호출 지켜짐",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_1f4ba8cc1c7fe8e74b92",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "tool_calls",
+        "usage": {
+          "prompt_tokens": 52,
+          "completion_tokens": 18,
+          "total_tokens": 70
+        },
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_d89c1f77eb8e48eeacf46475df1986d2",
+            "name": "get_weather",
+            "arguments": "{\"city\":\"서울\"}"
+          }
+        ],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.7,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_choice_none",
+      "model": "auto",
+      "rep": 1,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_76d8bb5a573f25badac6",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 62,
+          "completion_tokens": 54,
+          "total_tokens": 116
+        },
+        "content": "죄송하지만 현재 서울의 실시간 날씨를 조회할 수 없어요.",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.39,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_no_properties",
+      "model": "auto",
+      "rep": 1,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_fdad77259860af6ead3b",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 72,
+          "completion_tokens": 5,
+          "total_tokens": 77
+        },
+        "content": "OK",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.92,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "json_mode",
+      "model": "auto",
+      "rep": 1,
+      "router_model": null,
+      "verdict": "fail",
+      "detail": "response_format 요청 실패 (400): {\"error\":{\"message\":\"response_format is not supported\",\"type\":\"invalid_request_error\",\"code\":\"unsupp",
+      "response": {
+        "status": 400,
+        "headers": {},
+        "model": null,
+        "finish_reason": null,
+        "usage": null,
+        "content": "",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.04,
+        "retries": 0,
+        "error": null,
+        "error_body": "{\"error\":{\"message\":\"response_format is not supported\",\"type\":\"invalid_request_error\",\"code\":\"unsupported_parameter\"}}"
+      }
+    },
+    {
+      "case": "stop_sequence",
+      "model": "auto",
+      "rep": 1,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "fail",
+      "detail": "stop=['7'] 이 무시됨: '1\\n2\\n3\\n4\\n5\\n6\\n7\\n8\\n9\\n10'",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_92d9529a1af10f03b003",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 26,
+          "completion_tokens": 53,
+          "total_tokens": 79
+        },
+        "content": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.19,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "developer_role",
+      "model": "auto",
+      "rep": 1,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "content='PONG'",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_bacd44acd58e2d523d33",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 23,
+          "completion_tokens": 34,
+          "total_tokens": 57
+        },
+        "content": "PONG",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.01,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "vision",
+      "model": "auto",
+      "rep": 1,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "content='빨강'",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_27825db02c3e9d1ace24",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 22,
+          "completion_tokens": 31,
+          "total_tokens": 53
+        },
+        "content": "빨강",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.04,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "max_tokens",
+      "model": "auto",
+      "rep": 2,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "fail",
+      "detail": "200 인데 내용도 usage 도 없음 (usage={'prompt_tokens': 0, 'completion_tokens': 0, 'total_tokens': 0})",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_97c4bcfae6be0411fc0a",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "length",
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0
+        },
+        "content": "",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.72,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "max_completion_tokens",
+      "model": "auto",
+      "rep": 2,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "completion_tokens=30",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_c6a84ec0b5576c087e5d",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "length",
+        "usage": {
+          "prompt_tokens": 26,
+          "completion_tokens": 30,
+          "total_tokens": 56
+        },
+        "content": "1\n2\n3\n4",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.01,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "nonstream_basic",
+      "model": "auto",
+      "rep": 2,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_22fb83803913529e276d",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 13,
+          "completion_tokens": 5,
+          "total_tokens": 18
+        },
+        "content": "OK",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.69,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "stream_basic",
+      "model": "auto",
+      "rep": 2,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_9a8cae6c4c4cdab832cd",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 13,
+          "completion_tokens": 5,
+          "total_tokens": 18
+        },
+        "content": "OK",
+        "tool_calls": [],
+        "chunks": 3,
+        "saw_done": true,
+        "bad_lines": 0,
+        "total_s": 0.56,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_nonstream",
+      "model": "auto",
+      "rep": 2,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_4bc46d1cc2eb650d2e12",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "tool_calls",
+        "usage": {
+          "prompt_tokens": 62,
+          "completion_tokens": 18,
+          "total_tokens": 80
+        },
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_2e7567e4ba494108b8268ae27245c431",
+            "name": "get_weather",
+            "arguments": "{\"city\":\"서울\"}"
+          }
+        ],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.88,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_stream",
+      "model": "auto",
+      "rep": 2,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_17f26a7e9d0cb607d3be",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "tool_calls",
+        "usage": {
+          "prompt_tokens": 62,
+          "completion_tokens": 18,
+          "total_tokens": 80
+        },
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_0e7b45d0f7c440769bc46535d47d1c37",
+            "name": "get_weather",
+            "arguments": "{\"city\":\"서울\"}"
+          }
+        ],
+        "chunks": 8,
+        "saw_done": true,
+        "bad_lines": 0,
+        "total_s": 0.57,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_roundtrip",
+      "model": "auto",
+      "rep": 2,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_6142668254c48aeb9514",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 106,
+          "completion_tokens": 19,
+          "total_tokens": 125
+        },
+        "content": "서울은 현재 맑고 기온은 3°C예요.",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.93,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "parallel_tools",
+      "model": "auto",
+      "rep": 2,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "2개 호출",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_c957c1b3c4ef25d474bf",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "tool_calls",
+        "usage": {
+          "prompt_tokens": 70,
+          "completion_tokens": 49,
+          "total_tokens": 119
+        },
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_6cf3afe2cd6c49e9b9700e159bcca886",
+            "name": "get_weather",
+            "arguments": "{\"city\": \"서울\"}"
+          },
+          {
+            "id": "call_9a1ba6b4e40548229179628ff506048f",
+            "name": "get_weather",
+            "arguments": "{\"city\": \"부산\"}"
+          }
+        ],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.08,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_choice_forced",
+      "model": "auto",
+      "rep": 2,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "강제 호출 지켜짐",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_b8112b01e96ef97831eb",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "tool_calls",
+        "usage": {
+          "prompt_tokens": 52,
+          "completion_tokens": 18,
+          "total_tokens": 70
+        },
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_0bc1ba94628b4af58f2018c65525161e",
+            "name": "get_weather",
+            "arguments": "{\"city\":\"서울\"}"
+          }
+        ],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 2.53,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_choice_none",
+      "model": "auto",
+      "rep": 2,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_45e3a84235e162b7b2d3",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 62,
+          "completion_tokens": 48,
+          "total_tokens": 110
+        },
+        "content": "죄송하지만 현재 서울의 실시간 날씨를 조회할 수 없습니다.",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.03,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_no_properties",
+      "model": "auto",
+      "rep": 2,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_f4088a86a987487fb6f8",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 72,
+          "completion_tokens": 5,
+          "total_tokens": 77
+        },
+        "content": "OK",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.91,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "json_mode",
+      "model": "auto",
+      "rep": 2,
+      "router_model": null,
+      "verdict": "fail",
+      "detail": "response_format 요청 실패 (400): {\"error\":{\"message\":\"response_format is not supported\",\"type\":\"invalid_request_error\",\"code\":\"unsupp",
+      "response": {
+        "status": 400,
+        "headers": {},
+        "model": null,
+        "finish_reason": null,
+        "usage": null,
+        "content": "",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.04,
+        "retries": 0,
+        "error": null,
+        "error_body": "{\"error\":{\"message\":\"response_format is not supported\",\"type\":\"invalid_request_error\",\"code\":\"unsupported_parameter\"}}"
+      }
+    },
+    {
+      "case": "stop_sequence",
+      "model": "auto",
+      "rep": 2,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "fail",
+      "detail": "stop=['7'] 이 무시됨: '1\\n2\\n3\\n4\\n5\\n6\\n7\\n8\\n9\\n10'",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_ef4c534bb525a1feb8b2",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 26,
+          "completion_tokens": 51,
+          "total_tokens": 77
+        },
+        "content": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.09,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "developer_role",
+      "model": "auto",
+      "rep": 2,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "content='PONG'",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_bc7143b00545e579483a",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 23,
+          "completion_tokens": 29,
+          "total_tokens": 52
+        },
+        "content": "PONG",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.22,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "vision",
+      "model": "auto",
+      "rep": 2,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "warn",
+      "detail": "content=''",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_db33b67ee9ff4606cd6a",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "length",
+        "usage": {
+          "prompt_tokens": 22,
+          "completion_tokens": 50,
+          "total_tokens": 72
+        },
+        "content": "",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.82,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "max_tokens",
+      "model": "auto",
+      "rep": 3,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "completion_tokens=30",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_1974c963b3c3ffc6d685",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "length",
+        "usage": {
+          "prompt_tokens": 26,
+          "completion_tokens": 30,
+          "total_tokens": 56
+        },
+        "content": "1\n2\n3\n4",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.95,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "max_completion_tokens",
+      "model": "auto",
+      "rep": 3,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "completion_tokens=30",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_33dbcb067d0834733dbe",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "length",
+        "usage": {
+          "prompt_tokens": 26,
+          "completion_tokens": 30,
+          "total_tokens": 56
+        },
+        "content": "",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.69,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "nonstream_basic",
+      "model": "auto",
+      "rep": 3,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_a8e1572b121171e5e9c0",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 13,
+          "completion_tokens": 5,
+          "total_tokens": 18
+        },
+        "content": "OK",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.82,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "stream_basic",
+      "model": "auto",
+      "rep": 3,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_bb82efbbb7efceadb762",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 13,
+          "completion_tokens": 5,
+          "total_tokens": 18
+        },
+        "content": "OK",
+        "tool_calls": [],
+        "chunks": 3,
+        "saw_done": true,
+        "bad_lines": 0,
+        "total_s": 0.44,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_nonstream",
+      "model": "auto",
+      "rep": 3,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_74b1119a6cdc3abde71e",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "tool_calls",
+        "usage": {
+          "prompt_tokens": 62,
+          "completion_tokens": 18,
+          "total_tokens": 80
+        },
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_ff64c8e25dd14ab69ef59ac22b137794",
+            "name": "get_weather",
+            "arguments": "{\"city\":\"서울\"}"
+          }
+        ],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.89,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_stream",
+      "model": "auto",
+      "rep": 3,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_a51ae7f844a90f50884c",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "tool_calls",
+        "usage": {
+          "prompt_tokens": 62,
+          "completion_tokens": 18,
+          "total_tokens": 80
+        },
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_4108d888e2f04cd7b7732401b30da040",
+            "name": "get_weather",
+            "arguments": "{\"city\":\"서울\"}"
+          }
+        ],
+        "chunks": 8,
+        "saw_done": true,
+        "bad_lines": 0,
+        "total_s": 0.6,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_roundtrip",
+      "model": "auto",
+      "rep": 3,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_3227937d5cb2a71c024c",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 106,
+          "completion_tokens": 20,
+          "total_tokens": 126
+        },
+        "content": "서울은 현재 맑고, 기온은 3°C예요.",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.84,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "parallel_tools",
+      "model": "auto",
+      "rep": 3,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "2개 호출",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_9114b7f393d2374f862e",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "tool_calls",
+        "usage": {
+          "prompt_tokens": 70,
+          "completion_tokens": 49,
+          "total_tokens": 119
+        },
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_0f58bd36ae6e44f8a861d6aee1a0d0b1",
+            "name": "get_weather",
+            "arguments": "{\"city\": \"서울\"}"
+          },
+          {
+            "id": "call_9c006676d0984ca98652a1c66e35068c",
+            "name": "get_weather",
+            "arguments": "{\"city\": \"부산\"}"
+          }
+        ],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.92,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_choice_forced",
+      "model": "auto",
+      "rep": 3,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "강제 호출 지켜짐",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_5a589b90d75aceae37da",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "tool_calls",
+        "usage": {
+          "prompt_tokens": 52,
+          "completion_tokens": 19,
+          "total_tokens": 71
+        },
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_131debd5c18b428886a824775cd5a7b3",
+            "name": "get_weather",
+            "arguments": "{\"city\":\"Seoul\"}"
+          }
+        ],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.94,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_choice_none",
+      "model": "auto",
+      "rep": 3,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_b362169df476ce5ce3fa",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 62,
+          "completion_tokens": 53,
+          "total_tokens": 115
+        },
+        "content": "현재는 서울의 실시간 날씨를 조회할 수 없어요.",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.66,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_no_properties",
+      "model": "auto",
+      "rep": 3,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_83e1b9a2a1adbe9d3a94",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 72,
+          "completion_tokens": 5,
+          "total_tokens": 77
+        },
+        "content": "OK",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.81,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "json_mode",
+      "model": "auto",
+      "rep": 3,
+      "router_model": null,
+      "verdict": "fail",
+      "detail": "response_format 요청 실패 (400): {\"error\":{\"message\":\"response_format is not supported\",\"type\":\"invalid_request_error\",\"code\":\"unsupp",
+      "response": {
+        "status": 400,
+        "headers": {},
+        "model": null,
+        "finish_reason": null,
+        "usage": null,
+        "content": "",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.07,
+        "retries": 0,
+        "error": null,
+        "error_body": "{\"error\":{\"message\":\"response_format is not supported\",\"type\":\"invalid_request_error\",\"code\":\"unsupported_parameter\"}}"
+      }
+    },
+    {
+      "case": "stop_sequence",
+      "model": "auto",
+      "rep": 3,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "fail",
+      "detail": "stop=['7'] 이 무시됨: '1\\n2\\n3\\n4\\n5\\n6\\n7\\n8\\n9\\n10'",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_a7d28e1a0b55c553bd64",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 26,
+          "completion_tokens": 51,
+          "total_tokens": 77
+        },
+        "content": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.19,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "developer_role",
+      "model": "auto",
+      "rep": 3,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "content='PONG'",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_d170bf8db3e6d99baa78",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 23,
+          "completion_tokens": 30,
+          "total_tokens": 53
+        },
+        "content": "PONG",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.09,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "vision",
+      "model": "auto",
+      "rep": 3,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "content='빨강'",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_11071b336a8221bcb9bc",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 22,
+          "completion_tokens": 30,
+          "total_tokens": 52
+        },
+        "content": "빨강",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.87,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "max_tokens",
+      "model": "auto",
+      "rep": 4,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "completion_tokens=30",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_1759af4370ccbaab5c17",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "length",
+        "usage": {
+          "prompt_tokens": 26,
+          "completion_tokens": 30,
+          "total_tokens": 56
+        },
+        "content": "1\n2\n3\n4",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.96,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "max_completion_tokens",
+      "model": "auto",
+      "rep": 4,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "completion_tokens=30",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_0620ca2c973a57f6d77b",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "length",
+        "usage": {
+          "prompt_tokens": 26,
+          "completion_tokens": 30,
+          "total_tokens": 56
+        },
+        "content": "1",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.07,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "nonstream_basic",
+      "model": "auto",
+      "rep": 4,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_e38d86f1c53e03f51dea",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 13,
+          "completion_tokens": 24,
+          "total_tokens": 37
+        },
+        "content": "OK",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.92,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "stream_basic",
+      "model": "auto",
+      "rep": 4,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_1f9deeaaf0c06bfbee46",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 13,
+          "completion_tokens": 5,
+          "total_tokens": 18
+        },
+        "content": "OK",
+        "tool_calls": [],
+        "chunks": 3,
+        "saw_done": true,
+        "bad_lines": 0,
+        "total_s": 0.47,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_nonstream",
+      "model": "auto",
+      "rep": 4,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_c6bb0f18d339bf85f9cd",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "tool_calls",
+        "usage": {
+          "prompt_tokens": 62,
+          "completion_tokens": 18,
+          "total_tokens": 80
+        },
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_18c8f45371f5412482043b74ae7aef72",
+            "name": "get_weather",
+            "arguments": "{\"city\":\"서울\"}"
+          }
+        ],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.87,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_stream",
+      "model": "auto",
+      "rep": 4,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_66c8a4878b69ca3e291a",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "tool_calls",
+        "usage": {
+          "prompt_tokens": 62,
+          "completion_tokens": 18,
+          "total_tokens": 80
+        },
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_6a2a99730aed495ebbb0874a5762ee67",
+            "name": "get_weather",
+            "arguments": "{\"city\":\"서울\"}"
+          }
+        ],
+        "chunks": 8,
+        "saw_done": true,
+        "bad_lines": 0,
+        "total_s": 0.6,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_roundtrip",
+      "model": "auto",
+      "rep": 4,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_c7714f0a492e2cc43bf7",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 106,
+          "completion_tokens": 20,
+          "total_tokens": 126
+        },
+        "content": "서울은 현재 맑고, 기온은 3°C예요.",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.98,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "parallel_tools",
+      "model": "auto",
+      "rep": 4,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "2개 호출",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_25328f7fafa85d17ab5d",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "tool_calls",
+        "usage": {
+          "prompt_tokens": 70,
+          "completion_tokens": 49,
+          "total_tokens": 119
+        },
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_2745d2a4a3874ec28e2236a2f2735605",
+            "name": "get_weather",
+            "arguments": "{\"city\": \"서울\"}"
+          },
+          {
+            "id": "call_8e29e739f2934362a5cc36e85978923c",
+            "name": "get_weather",
+            "arguments": "{\"city\": \"부산\"}"
+          }
+        ],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.92,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_choice_forced",
+      "model": "auto",
+      "rep": 4,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "강제 호출 지켜짐",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_548136097445f3f256ac",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "tool_calls",
+        "usage": {
+          "prompt_tokens": 52,
+          "completion_tokens": 18,
+          "total_tokens": 70
+        },
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_773e9aac0717474889d4f5e0d043ef1c",
+            "name": "get_weather",
+            "arguments": "{\"city\":\"서울\"}"
+          }
+        ],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.88,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_choice_none",
+      "model": "auto",
+      "rep": 4,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_ab89274877b6ad5e817d",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 62,
+          "completion_tokens": 79,
+          "total_tokens": 141
+        },
+        "content": "죄송하지만 지금은 서울의 실시간 날씨를 조회할 수 없어요. 날씨 앱이나 기상청에서 확인해 주세요.",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.13,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_no_properties",
+      "model": "auto",
+      "rep": 4,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_db8c80e6f8d86626fa59",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 72,
+          "completion_tokens": 5,
+          "total_tokens": 77
+        },
+        "content": "OK",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.75,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "json_mode",
+      "model": "auto",
+      "rep": 4,
+      "router_model": null,
+      "verdict": "fail",
+      "detail": "response_format 요청 실패 (400): {\"error\":{\"message\":\"response_format is not supported\",\"type\":\"invalid_request_error\",\"code\":\"unsupp",
+      "response": {
+        "status": 400,
+        "headers": {},
+        "model": null,
+        "finish_reason": null,
+        "usage": null,
+        "content": "",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.04,
+        "retries": 0,
+        "error": null,
+        "error_body": "{\"error\":{\"message\":\"response_format is not supported\",\"type\":\"invalid_request_error\",\"code\":\"unsupported_parameter\"}}"
+      }
+    },
+    {
+      "case": "stop_sequence",
+      "model": "auto",
+      "rep": 4,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "fail",
+      "detail": "stop=['7'] 이 무시됨: '1\\n2\\n3\\n4\\n5\\n6\\n7\\n8\\n9\\n10'",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_37d1115e770c14a66e06",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 26,
+          "completion_tokens": 43,
+          "total_tokens": 69
+        },
+        "content": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.02,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "developer_role",
+      "model": "auto",
+      "rep": 4,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "content='PONG'",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_9f65b0c829d624f41753",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 23,
+          "completion_tokens": 32,
+          "total_tokens": 55
+        },
+        "content": "PONG",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.84,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "vision",
+      "model": "auto",
+      "rep": 4,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "content='빨강'",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_a6aeda515c1dde5247ef",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 22,
+          "completion_tokens": 36,
+          "total_tokens": 58
+        },
+        "content": "빨강",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.64,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "max_tokens",
+      "model": "auto",
+      "rep": 5,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "completion_tokens=30",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_9649630edabdfd008691",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "length",
+        "usage": {
+          "prompt_tokens": 26,
+          "completion_tokens": 30,
+          "total_tokens": 56
+        },
+        "content": "1\n",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.91,
+        "retries": 1,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "max_completion_tokens",
+      "model": "auto",
+      "rep": 5,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "completion_tokens=30",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_af2b5fdecd7dbb91a237",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "length",
+        "usage": {
+          "prompt_tokens": 26,
+          "completion_tokens": 30,
+          "total_tokens": 56
+        },
+        "content": "1\n",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.04,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "nonstream_basic",
+      "model": "auto",
+      "rep": 5,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_321a5c2aee737770f0b7",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 13,
+          "completion_tokens": 5,
+          "total_tokens": 18
+        },
+        "content": "OK",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.65,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "stream_basic",
+      "model": "auto",
+      "rep": 5,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_b5d97971865fdf596dc7",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 13,
+          "completion_tokens": 17,
+          "total_tokens": 30
+        },
+        "content": "OK",
+        "tool_calls": [],
+        "chunks": 3,
+        "saw_done": true,
+        "bad_lines": 0,
+        "total_s": 0.5,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_nonstream",
+      "model": "auto",
+      "rep": 5,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_c4e05d0591734ce06b7a",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "tool_calls",
+        "usage": {
+          "prompt_tokens": 62,
+          "completion_tokens": 18,
+          "total_tokens": 80
+        },
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_c4df7f663fec42d28d34317527ff990c",
+            "name": "get_weather",
+            "arguments": "{\"city\":\"서울\"}"
+          }
+        ],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.93,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_stream",
+      "model": "auto",
+      "rep": 5,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_212c629681e48243be2a",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "tool_calls",
+        "usage": {
+          "prompt_tokens": 62,
+          "completion_tokens": 18,
+          "total_tokens": 80
+        },
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_c5bef4e8ebc34a058c656a298c686d5d",
+            "name": "get_weather",
+            "arguments": "{\"city\":\"서울\"}"
+          }
+        ],
+        "chunks": 8,
+        "saw_done": true,
+        "bad_lines": 0,
+        "total_s": 1.18,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_roundtrip",
+      "model": "auto",
+      "rep": 5,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_8da1ed89af7a7c8fb057",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 106,
+          "completion_tokens": 19,
+          "total_tokens": 125
+        },
+        "content": "서울은 현재 맑고, 기온은 3°C입니다.",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.92,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "parallel_tools",
+      "model": "auto",
+      "rep": 5,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "2개 호출",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_26fe2c31846625729922",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "tool_calls",
+        "usage": {
+          "prompt_tokens": 70,
+          "completion_tokens": 49,
+          "total_tokens": 119
+        },
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_6b3f82d0a731455fb73169400463e715",
+            "name": "get_weather",
+            "arguments": "{\"city\": \"서울\"}"
+          },
+          {
+            "id": "call_6d5deb23ff28452496458829ad0c907d",
+            "name": "get_weather",
+            "arguments": "{\"city\": \"부산\"}"
+          }
+        ],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.22,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_choice_forced",
+      "model": "auto",
+      "rep": 5,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "강제 호출 지켜짐",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_7fde4bd7e0e52ed0c00c",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "tool_calls",
+        "usage": {
+          "prompt_tokens": 52,
+          "completion_tokens": 18,
+          "total_tokens": 70
+        },
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_1450e68b5cc947b5a0069cf73b33e4d0",
+            "name": "get_weather",
+            "arguments": "{\"city\":\"서울\"}"
+          }
+        ],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.68,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_choice_none",
+      "model": "auto",
+      "rep": 5,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_14acb0ac1a87b76b8d1a",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 62,
+          "completion_tokens": 63,
+          "total_tokens": 125
+        },
+        "content": "현재는 서울의 실시간 날씨를 조회할 수 없어요. 다른 날씨 앱이나 기상청에서 확인해 주세요.",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.36,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "tool_no_properties",
+      "model": "auto",
+      "rep": 5,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_20418b7444bec749f137",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 72,
+          "completion_tokens": 5,
+          "total_tokens": 77
+        },
+        "content": "OK",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.68,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "json_mode",
+      "model": "auto",
+      "rep": 5,
+      "router_model": null,
+      "verdict": "fail",
+      "detail": "response_format 요청 실패 (400): {\"error\":{\"message\":\"response_format is not supported\",\"type\":\"invalid_request_error\",\"code\":\"unsupp",
+      "response": {
+        "status": 400,
+        "headers": {},
+        "model": null,
+        "finish_reason": null,
+        "usage": null,
+        "content": "",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.08,
+        "retries": 0,
+        "error": null,
+        "error_body": "{\"error\":{\"message\":\"response_format is not supported\",\"type\":\"invalid_request_error\",\"code\":\"unsupported_parameter\"}}"
+      }
+    },
+    {
+      "case": "stop_sequence",
+      "model": "auto",
+      "rep": 5,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "fail",
+      "detail": "stop=['7'] 이 무시됨: '1\\n2\\n3\\n4\\n5\\n6\\n7\\n8\\n9\\n10'",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_83e0602cb88f8fc5b88e",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 26,
+          "completion_tokens": 48,
+          "total_tokens": 74
+        },
+        "content": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.09,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "developer_role",
+      "model": "auto",
+      "rep": 5,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "content='PONG'",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_ac2203daac724c7db13b",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 23,
+          "completion_tokens": 29,
+          "total_tokens": 52
+        },
+        "content": "PONG",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.81,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "vision",
+      "model": "auto",
+      "rep": 5,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "pass",
+      "detail": "content='빨강'",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_fbc7e5c5aeba9a909a07",
+          "X-Router-Mode": "auto",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 22,
+          "completion_tokens": 38,
+          "total_tokens": 60
+        },
+        "content": "빨강",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.92,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "err_invalid_model",
+      "model": "no-such/model-xyz",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 404,
+        "headers": {},
+        "model": null,
+        "finish_reason": null,
+        "usage": null,
+        "content": "",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.07,
+        "retries": 0,
+        "error": null,
+        "error_body": "{\"error\":{\"message\":\"model not found\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}"
+      }
+    },
+    {
+      "case": "err_bad_key",
+      "model": "auto",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 401,
+        "headers": {},
+        "model": null,
+        "finish_reason": null,
+        "usage": null,
+        "content": "",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.05,
+        "retries": 0,
+        "error": null,
+        "error_body": "{\"error\":{\"message\":\"invalid api key\",\"type\":\"authentication_error\",\"code\":\"invalid_api_key\"}}"
+      }
+    },
+    {
+      "case": "err_no_messages",
+      "model": "auto",
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 400,
+        "headers": {},
+        "model": null,
+        "finish_reason": null,
+        "usage": null,
+        "content": "",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.05,
+        "retries": 0,
+        "error": null,
+        "error_body": "{\"error\":{\"message\":\"messages must be a non-empty array\",\"type\":\"invalid_request_error\",\"code\":\"invalid_request\"}}"
+      }
+    },
+    {
+      "case": "err_malformed_json",
+      "model": null,
+      "verdict": "pass",
+      "detail": "정상",
+      "response": {
+        "status": 400,
+        "headers": {},
+        "model": null,
+        "finish_reason": null,
+        "usage": null,
+        "content": "",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.07,
+        "retries": 0,
+        "error": null,
+        "error_body": "{\"error\":{\"message\":\"invalid request\",\"type\":\"invalid_request_error\",\"code\":\"invalid_request\"}}"
+      }
+    }
+  ]
+}

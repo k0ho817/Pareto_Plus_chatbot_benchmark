@@ -1,0 +1,260 @@
+{
+  "meta": {
+    "url": "https://pareto-plus.ai/clients/vscode/v1/chat/completions",
+    "models": [
+      "openai/gpt-6-luna",
+      "anthropic/claude-haiku-5-5",
+      "google/gemini-3.8-flash",
+      "qwen/qwen3.7-flash"
+    ],
+    "cases": [
+      "stop_sequence",
+      "json_mode"
+    ],
+    "repetitions": 1,
+    "run_started": "2026-12-15T13:49:23",
+    "run_finished": "2026-12-15T13:49:30"
+  },
+  "results": [
+    {
+      "case": "stop_sequence",
+      "model": "openai/gpt-6-luna",
+      "rep": 1,
+      "router_model": "openai/gpt-6-luna",
+      "verdict": "fail",
+      "detail": "stop=['7'] 이 무시됨: '1\\n2\\n3\\n4\\n5\\n6\\n7\\n8\\n9\\n10'",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_4ed3672b959821eda7e2",
+          "X-Router-Mode": "model_specified",
+          "X-Router-Model": "openai/gpt-6-luna",
+          "X-Router-Profile": "general"
+        },
+        "model": "openai/gpt-6-luna",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 26,
+          "completion_tokens": 48,
+          "total_tokens": 74
+        },
+        "content": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.02,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "json_mode",
+      "model": "openai/gpt-6-luna",
+      "rep": 1,
+      "router_model": null,
+      "verdict": "fail",
+      "detail": "response_format 요청 실패 (400): {\"error\":{\"message\":\"response_format is not supported\",\"type\":\"invalid_request_error\",\"code\":\"unsupp",
+      "response": {
+        "status": 400,
+        "headers": {},
+        "model": null,
+        "finish_reason": null,
+        "usage": null,
+        "content": "",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.07,
+        "retries": 0,
+        "error": null,
+        "error_body": "{\"error\":{\"message\":\"response_format is not supported\",\"type\":\"invalid_request_error\",\"code\":\"unsupported_parameter\"}}"
+      }
+    },
+    {
+      "case": "stop_sequence",
+      "model": "anthropic/claude-haiku-5-5",
+      "rep": 1,
+      "router_model": "anthropic/claude-haiku-5-5",
+      "verdict": "pass",
+      "detail": "finish=stop",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_dfe36d76ee49961e80ec",
+          "X-Router-Mode": "model_specified",
+          "X-Router-Model": "anthropic/claude-haiku-5-5",
+          "X-Router-Profile": "general"
+        },
+        "model": "anthropic/claude-haiku-5-5",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 45,
+          "completion_tokens": 13,
+          "total_tokens": 58
+        },
+        "content": "1\n2\n3\n4\n5\n6\n",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.06,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "json_mode",
+      "model": "anthropic/claude-haiku-5-5",
+      "rep": 1,
+      "router_model": null,
+      "verdict": "fail",
+      "detail": "response_format 요청 실패 (400): {\"error\":{\"message\":\"response_format is not supported\",\"type\":\"invalid_request_error\",\"code\":\"unsupp",
+      "response": {
+        "status": 400,
+        "headers": {},
+        "model": null,
+        "finish_reason": null,
+        "usage": null,
+        "content": "",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.03,
+        "retries": 0,
+        "error": null,
+        "error_body": "{\"error\":{\"message\":\"response_format is not supported\",\"type\":\"invalid_request_error\",\"code\":\"unsupported_parameter\"}}"
+      }
+    },
+    {
+      "case": "stop_sequence",
+      "model": "google/gemini-3.8-flash",
+      "rep": 1,
+      "router_model": "google/gemini-3.8-flash",
+      "verdict": "warn",
+      "detail": "6 이전에 끝남: ''",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_081e0b46b7ad60cd69b0",
+          "X-Router-Mode": "model_specified",
+          "X-Router-Model": "google/gemini-3.8-flash",
+          "X-Router-Profile": "general"
+        },
+        "model": "google/gemini-3.8-flash",
+        "finish_reason": "length",
+        "usage": {
+          "prompt_tokens": 20,
+          "completion_tokens": 96,
+          "total_tokens": 116
+        },
+        "content": "",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 3.25,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "json_mode",
+      "model": "google/gemini-3.8-flash",
+      "rep": 1,
+      "router_model": null,
+      "verdict": "fail",
+      "detail": "response_format 요청 실패 (400): {\"error\":{\"message\":\"response_format is not supported\",\"type\":\"invalid_request_error\",\"code\":\"unsupp",
+      "response": {
+        "status": 400,
+        "headers": {},
+        "model": null,
+        "finish_reason": null,
+        "usage": null,
+        "content": "",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.04,
+        "retries": 0,
+        "error": null,
+        "error_body": "{\"error\":{\"message\":\"response_format is not supported\",\"type\":\"invalid_request_error\",\"code\":\"unsupported_parameter\"}}"
+      }
+    },
+    {
+      "case": "stop_sequence",
+      "model": "qwen/qwen3.7-flash",
+      "rep": 1,
+      "router_model": "qwen/qwen3.7-flash",
+      "verdict": "warn",
+      "detail": "6 이전에 끝남: ''",
+      "response": {
+        "status": 200,
+        "headers": {
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          "X-Powered-By": "Express",
+          "X-Request-Id": "req_30b50174e744961cb912",
+          "X-Router-Mode": "model_specified",
+          "X-Router-Model": "qwen/qwen3.7-flash",
+          "X-Router-Profile": "general"
+        },
+        "model": "qwen/qwen3.7-flash",
+        "finish_reason": "length",
+        "usage": {
+          "prompt_tokens": 30,
+          "completion_tokens": 100,
+          "total_tokens": 130
+        },
+        "content": "",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 1.65,
+        "retries": 0,
+        "error": null,
+        "error_body": null
+      }
+    },
+    {
+      "case": "json_mode",
+      "model": "qwen/qwen3.7-flash",
+      "rep": 1,
+      "router_model": null,
+      "verdict": "fail",
+      "detail": "response_format 요청 실패 (400): {\"error\":{\"message\":\"response_format is not supported\",\"type\":\"invalid_request_error\",\"code\":\"unsupp",
+      "response": {
+        "status": 400,
+        "headers": {},
+        "model": null,
+        "finish_reason": null,
+        "usage": null,
+        "content": "",
+        "tool_calls": [],
+        "chunks": 0,
+        "saw_done": false,
+        "bad_lines": 0,
+        "total_s": 0.04,
+        "retries": 0,
+        "error": null,
+        "error_body": "{\"error\":{\"message\":\"response_format is not supported\",\"type\":\"invalid_request_error\",\"code\":\"unsupported_parameter\"}}"
+      }
+    }
+  ]
+}

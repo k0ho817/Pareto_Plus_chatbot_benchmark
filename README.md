@@ -49,47 +49,12 @@ python chat.py
 
 향후 작업은 재현성 있는 테스트 입력, 명시적인 평가 기준, 요청·응답 메타데이터와 오류 기록, 비교 가능한 결과 보고를 갖춘 벤치마크 도구를 만드는 것입니다. API 비용과 요청 한도, 데이터 사용 권한을 고려해 실행 규모를 통제합니다. 단계별 계획과 완료 기준은 [`PLAN.md`](PLAN.md)를 참고하세요.
 
-## 해결된 이슈 기록
+## 이슈 기록
 
-- **VS Code Copilot Chat 에이전트 응답 멈춤 (해결됨)**
-  - 증상: Copilot Chat 에이전트 모드에서 `model: auto` 사용 시 간단한 요청도 5분 이상 끝나지 않았습니다.
-  - 원인: zsh(powerlevel10k) 셸 통합 문제로 터미널 명령 완료 신호를 받지 못해 타임아웃까지 대기한 것입니다. Pareto Plus 쪽 문제는 아니었습니다.
-  - 결과: 해결되었으며 Pareto Plus에는 문제가 없었습니다.
-  - 관련 조사 자료(`bug_report/`)는 작업 트리에서 삭제했습니다. 필요하면 커밋 `42e988b`에서 복구할 수 있습니다.
+VS Code Copilot Chat에서 Pareto Plus를 쓰며 찾은 문제와 조사 결과는 [bug_report/BUG_REPORT.md](bug_report/BUG_REPORT.md)에 정리했습니다. 조사에 쓴 스크립트와 원시 결과도 `bug_report/`에 있습니다.
 
-## 확인할 이슈
-
-- **Copilot Chat 응답이 `length`로 잘린 뒤 "Sorry, no response was returned" 표시 (미확인)**
-  - 증상: 2026-12-14 17:43, 파일 4개를 읽은 다음 요청이 19초 만에 `finish_reason: length`로 잘렸고, Copilot이 에이전트 루프를 멈췄습니다(`Stop hook result: shouldContinue=false`).
-  - 17:46에 "Try Again"으로 다시 보낸 요청도 19.7초 만에 `length`로 잘렸습니다. 이번에는 "테스트를 작성하겠습니다"라는 앞부분 문장만 화면에 남고 파일 생성은 일어나지 않았습니다. 테스트 파일 내용을 도구 호출 인자로 쓰던 중에 잘려서 도구 호출이 버려진 것으로 보입니다(추정). 이후 "왜 멈췄니"에 답한 모델(`openai/gpt-6.2-sol`)은 "제 실수"라고 설명했지만, 로그상 원인은 잘림입니다.
-  - 같은 날 잘린 요청이 이 두 건을 포함해 7건입니다(19~41초). 나머지 5건은 대화 기록 요약 요청이었습니다. 두 건 모두 직전 요청이 `anthropic/claude-haiku-5-5`로 라우팅됐지만, Copilot 로그에는 잘린 요청의 라우팅 모델이 `auto`로만 남습니다.
-  - Copilot은 `max_tokens`와 `max_completion_tokens`를 보내지 않습니다. 그래서 게이트웨이나 라우팅된 모델의 기본 출력 상한에 걸렸을 가능성이 있습니다(추정).
-  - 직접 호출 결과 (2026-12-15, `bug_report/truncation_test.py --max-tokens none`, 입력 27토큰, 모델별 1회):
-
-    | 요청 모델 | 라우팅 | finish_reason | completion_tokens | 전체 시간 |
-    |---|---|---|---|---|
-    | `auto` | `openai/gpt-6-luna` | stop | 14,297 | 65.4초 |
-    | `anthropic/claude-haiku-5-5` | `anthropic/claude-haiku-5-5` | **length** | **4,096** | 12.6초 |
-    | `openai/gpt-6-luna` | `openai/gpt-6-luna` | stop | 14,175 | 65.2초 |
-    | `anthropic/claude-haiku-5-5` (`max_tokens: 16000` 명시) | `anthropic/claude-haiku-5-5` | stop | 14,165 | 39.4초 |
-
-    `max_tokens`를 생략하면 `anthropic/claude-haiku-5-5`는 정확히 4,096토큰에서 잘렸고, 명시하면 같은 프롬프트를 14,165토큰까지 끝냈습니다. 4,096은 모델 한계가 아니라 `max_tokens`를 생략했을 때 적용되는 기본값입니다. `gpt-6-luna`는 생략해도 상한 없이 끝까지 생성했습니다.
-  - 모델별 스캔 (2026-12-15 13:19, `bug_report/model_cap_scan.py`, `max_tokens` 생략, 모델별 1회, 출력 16,000자(약 9천 토큰)에서 중단):
-
-    | 결과 | 모델 |
-    |---|---|
-    | 4,096토큰에서 잘림 | `anthropic/claude-opus-5-5`, `anthropic/claude-sonnet-5-5`, `anthropic/claude-haiku-5-5`, `anthropic/claude-fable-5-2` |
-    | 8,192토큰에서 잘림 | `perceptron/perceptron-mk1.5` |
-    | 약 9천 토큰까지 잘리지 않음 | `openai/gpt-6-luna`, `gpt-6.1-terra`, `gpt-6.1-sol`, `gpt-6.2-sol`, `gpt-6.2-astra`, `upstage/solar-mini4`, `qwen/qwen3.6-plus`, `qwen3.6-35b-a3b`, `qwen3.7-max`, `qwen3.7-flash`, `glm/glm-5.3`, `glm-5.3-flash`, `kimi/kimi-k3.1-pro`, `deepseek/deepseek-v4-pro`, `deepseek-v4-flash`, `grok/grok-4.3`, `grok-4.7` |
-    | 판단 불가 (모델이 일찍 스스로 끝냄) | `anthropic/claude-sonnet-5`(1,272), `google/gemini-3.8-flash`(1,299), `gemma/gemma-4-26b-a4b-it`(251), `gemma/gemma-4-31b`(135), `upstage/solar-pro4`(40) |
-    | 오류 | `qwen/qwen3.7-plus`, `qwen/qwen3.8-max-0902`, `kimi/kimi-k2.6` (30초 `upstream_timeout`), `google/gemini-robotics-er-2` (`upstream rejected the request`) |
-
-    잘리는 모델은 Anthropic 5.x 계열 4개와 perceptron입니다. `auto`가 이 모델들로 라우팅되면 Copilot 요청이 잘릴 수 있습니다.
-  - 남은 확인:
-    1. Copilot에서 잘린 요청이 실제로 위 모델로 라우팅됐는지 프록시로 확인합니다. 지금은 직전 요청이 haiku-5-5였다는 것까지만 확인했습니다.
-    2. Pareto Plus에 문의합니다: `max_tokens`가 없을 때 Anthropic 계열은 4,096, perceptron은 8,192가 적용되는 이유와, 다른 모델처럼 모델 최대 출력을 기본값으로 쓸 수 있는지.
-    3. 판단 불가·오류 모델은 필요하면 다시 확인합니다.
-  - 도구: `bug_report/pareto_logging_proxy.py`, `bug_report/truncation_test.py`, `bug_report/model_cap_scan.py`
+- 해결: Copilot 에이전트가 터미널 명령마다 5분씩 멈추던 문제. 원인은 로컬 zsh(powerlevel10k)였습니다.
+- 확인 중: `max_tokens`를 생략하면 Anthropic 5.x 모델 출력이 4,096토큰에서 잘리는 문제, `response_format` 미지원, `stop` 무시, 내용과 usage가 0인 성공 응답, 429 응답 헤더 누락.
 
 ## 보안 및 데이터
 
